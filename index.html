@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>初级会计实务 · 刷题系统</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header-inner">
+      <h1 class="logo">📘 初级会计实务 · 刷题系统</h1>
+      <p class="subtitle">备战2025 · 章节全覆盖 · 智能错题本</p>
+    </div>
+  </header>
+
+  <nav class="nav">
+    <button class="nav-btn active" data-tab="practice">📝 刷题</button>
+    <button class="nav-btn" data-tab="chapters">📂 章节</button>
+    <button class="nav-btn" data-tab="errors">❌ 错题本</button>
+    <button class="nav-btn" data-tab="stats">📊 统计</button>
+  </nav>
+
+  <main class="main">
+
+    <section class="tab-panel active" id="panel-practice">
+      <div class="progress-bar-wrap">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <p class="progress-text" id="progressText">0 / 0</p>
+
+      <div class="question-card" id="questionCard">
+        <div class="question-meta" id="questionMeta"></div>
+        <div class="question-text" id="questionText">加载中...</div>
+        <div class="options-list" id="optionsList"></div>
+        <div class="explanation-box" id="explanationBox" style="display:none"></div>
+      </div>
+
+      <div class="btn-group">
+        <button class="btn btn-secondary" id="btnPrev">← 上一题</button>
+        <button class="btn btn-primary" id="btnConfirm">确认答案</button>
+        <button class="btn btn-secondary" id="btnNext">下一题 →</button>
+      </div>
+
+      <div class="nav-info">
+        <span id="currentInfo"></span>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="panel-chapters">
+      <h2 class="panel-title">📂 章节选择</h2>
+      <div class="chapter-list" id="chapterList"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-errors">
+      <h2 class="panel-title">❌ 错题本</h2>
+      <div class="error-list" id="errorList"></div>
+      <div class="empty-state" id="errorEmpty" style="display:none">🎉 暂无错题，继续保持！</div>
+      <button class="btn btn-danger" id="btnClearErrors" style="display:none">清空错题本</button>
+    </section>
+
+    <section class="tab-panel" id="panel-stats">
+      <h2 class="panel-title">📊 学习统计</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="statTotal">0</div>
+          <div class="stat-label">答题总数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statCorrect">0%</div>
+          <div class="stat-label">正确率</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statErrors">0</div>
+          <div class="stat-label">错题数</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statChapters">0</div>
+          <div class="stat-label">已做章节</div>
+        </div>
+      </div>
+      <button class="btn btn-danger" id="btnReset">重置所有进度</button>
+    </section>
+
+  </main>
+
+  <div class="loading-overlay" id="loadingOverlay">
+    <div class="loading-spinner"></div>
+    <p>📚 正在加载题库...</p>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

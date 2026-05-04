@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "total_expected": 400,
+  "chapters": ["资产", "负债", "收入", "费用与利润", "所有者权益", "财务报告", "管理会计基础", "政府会计"],
+  "files": [
+    { "file": "data/资产.json", "chapter": "资产", "count": 3 },
+    { "file": "data/负债.json", "chapter": "负债", "count": 2 }
+  ]
+}
